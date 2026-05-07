@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Document</title>
+    <link rel="stylesheet" href="./css/main.css" />
+  </head>
+  <body>
+    <div class="crud-card">
+      <h2>Foydalanuvchilar Ro'yxati</h2>
+
+      <form id="c-user" class="input-group">
+        <input
+          type="text"
+          name="name"
+          id="nameInput"
+          placeholder="Foydalanuvchi ismi..."
+          required
+        />
+        <input
+          type="email"
+          name="email"
+          id="emailInput"
+          placeholder="Email manzili..."
+          required
+        />
+        <input type="checkbox" name="status" />
+        <button class="btn-add">Qo'shish</button>
+      </form>
+
+      <!-- Jadval qismi -->
+      <div class="table-container">
+        <table>
+          <thead>
+            <tr>
+              <th>#ID</th>
+              <th>Ism va Familiya</th>
+              <th>Email</th>
+              <th>Holati</th>
+              <th>Amallar</th>
+            </tr>
+          </thead>
+          <tbody id="userList"></tbody>
+        
+        </table>
+      </div>
+    </div>
+    <script type="module" src="./dats.js"></script>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
