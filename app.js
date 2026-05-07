@@ -14,7 +14,7 @@ function updateUi(users) {
             <td>${user.email}</td>
             <td><span class="status-badge">${user.status}</span></td>
             <td>
-              <button onclick="handleEdit(${user.id})" class="btn-edit">Tahrirlash</button>
+              <button onclick="handleEdit(${user.id})" class="btn-edit">edit</button>
               <button onclick="handleDelete(${user.id})" class="btn-delete">O'chirish</button>
             </td>
           </tr>
